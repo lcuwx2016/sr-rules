@@ -1,0 +1,37 @@
+{
+  "generated_at_utc": "2026-12-18T22:58:58Z",
+  "jobs": {
+    "geosite-category-ads-all": {
+      "count": 216115,
+      "sha256": "561e014c719a1e1182d3da0ee6d17600ec11b5668bec6d929df63d393a7c66f4",
+      "sources": [
+        "https://raw.githubusercontent.com/wx2020/smartdns-rules/data/geosite-category-ads-all.lst"
+      ]
+    },
+    "cn": {
+      "count": 108284,
+      "sha256": "e21436fdbc4a0912c8fadfcae5e86518be7b7c635fdb0ce414547547697d8e43",
+      "sources": [
+        "https://raw.githubusercontent.com/wx2020/smartdns-rules/data/cn.lst"
+      ]
+    },
+    "not-cn": {
+      "count": 26705,
+      "sha256": "6bbf5e462344b3dc0c8e81c1c12ce85a676fd11961f68e01ea1b4e8d2a6232ba",
+      "sources": [
+        "https://raw.githubusercontent.com/wx2020/smartdns-rules/data/not-cn.lst"
+      ]
+    },
+    "geosite-gfw": {
+      "count": 4471,
+      "sha256": "bdb510f1f3f1e38db2154af2f106c0460785c74a2769852499796c2617fa5d5d",
+      "sources": [
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-gfw.json"
+      ]
+    }
+  },
+  "conf": {
+    "sha256": "65394e4e9543ea2483e332f19e2cfd5a48620c5b3744b07fe7711fab2d0e46bd",
+    "lines": 351584
+  }
+}
