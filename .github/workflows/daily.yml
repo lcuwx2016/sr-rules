@@ -57,11 +57,12 @@ jobs:
           body: |
             Daily Shadowrocket rules built from smartdns-rules + flyzstu geosite.
 
+            - Tailscale: 100.64.0.0/10 / fd7a:115c:a1e0::/48 / ts.net 及可选宣告子网，置于 [Rule] 顶部
             - 广告 REJECT: ads-custom.lst + geosite-category-ads-all
-            - GFW PROXY: geosite-gfw (before CN, matching gw route order)
-            - 国内 DIRECT: cn.lst + GEOIP,CN,DIRECT
+            - GFW PROXY: geosite-gfw (before CN, matching upstream route order)
+            - 国内 DIRECT: cn.lst + CN IPv6 CIDR 覆盖 + GEOIP,CN,DIRECT
             - 兜底: FINAL,PROXY
-            - not-cn 归档（IPv6 抑制由 ipv6=false 表达）
+            - not-cn: 归档并参与 PROXY 段（排在国内段之后）
 
             See manifest.json for counts and sha256.
           files: |
