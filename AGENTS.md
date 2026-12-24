@@ -4,7 +4,8 @@
 
 每日构建 Shadowrocket 规则，供移动端使用（去广告 + 国内外划分）。**GitHub 公开仓 `github.com/lcuwx2016/sr-rules`**（账户 lcuwx2016；main 源码，data 产物分支），工作区 `~/workspaces/sr-rules`。2026-11-20 立项。
 
-同日用户要求从 Gitea 私库 `git.wx2020.cn/wx2020/sr-rules` 迁到 GitHub：原 Gitea 仓保留但不再发布，workflow 从 `.gitea/workflows/` 改为 `.github/workflows/`，`prev_manifest_url` 改 GitHub raw。
+同日用户要求从 Gitea 私库 `git.wx2020.cn/wx2020/sr-rules` 迁到 GitHub：workflow 从 `.gitea/workflows/` 改为 `.github/workflows/`，`prev_manifest_url` 改 GitHub raw。
+**注意（2026-12-24 核实）**：Gitea 旧仓并未停止发布——它仍保留 `.gitea/workflows/daily.yml` 且 Gitea Actions 每天 03:30 照常构建、更新 `data` 分支和 `data-YYYYMMDD` Release，用的是停在 11-20（`52d2195`）的旧代码（不含 IPv6/Tailscale）；且该仓现为 **public**，描述里仍含内网代号「GW」。待清理（停 CI / 归档或删除 / 改回私有）。
 
 ## 架构（参照 wx2020/smartdns-rules，但源与产物不同）
 
