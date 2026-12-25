@@ -1,0 +1,42 @@
+{
+  "generated_at_utc": "2026-12-25T23:30:27Z",
+  "jobs": {
+    "geosite-category-ads-all": {
+      "count": 218347,
+      "sha256": "b0fa0984a3652cc3d045a46942161ea842d3bfdfa9cf707fd63f58153a726aaa",
+      "sources": [
+        "https://raw.githubusercontent.com/wx2020/smartdns-rules/data/geosite-category-ads-all.lst"
+      ]
+    },
+    "cn": {
+      "count": 108056,
+      "sha256": "9a4e92e8cec2ede7d280f9384a70445191d62bd973d95c9a8bd3b2eaff5bb0e5",
+      "sources": [
+        "https://raw.githubusercontent.com/wx2020/smartdns-rules/data/cn.lst"
+      ]
+    },
+    "not-cn": {
+      "count": 26755,
+      "sha256": "75266210291495746dd5e5359ee44ed5a83441526ad668137d5e38943abe2825",
+      "sources": [
+        "https://raw.githubusercontent.com/wx2020/smartdns-rules/data/not-cn.lst"
+      ]
+    },
+    "geosite-gfw": {
+      "count": 4474,
+      "sha256": "d3e89441f4c55b6b085f9805527b2b74495bc5f9e061087d0a40b7b0ceac4be0",
+      "sources": [
+        "https://raw.githubusercontent.com/flyzstu/sing-box-rules/rule-set-geosite/geosite-gfw.json"
+      ]
+    }
+  },
+  "conf": {
+    "sha256": "069efdc957b48cf1728a5b8867ce68eb1a9d5f6c5907890ae3390394a34f80f0",
+    "lines": 354946
+  },
+  "cn_ipv6": {
+    "source": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/surge/cn.txt",
+    "count": 1293
+  },
+  "tailscale_routes": []
+}
